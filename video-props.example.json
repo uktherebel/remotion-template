@@ -1,0 +1,42 @@
+{
+  "assets": {
+    "parentA": "assets/parent-mom.jpg",
+    "parentB": "assets/parent-dad.jpg",
+    "babyNeutral": "assets/baby-neutral.jpg",
+    "babyMom": "assets/baby-mom.jpg",
+    "babyDad": "assets/baby-dad.jpg",
+    "leftHand": "assets/hand-left.png",
+    "rightHand": "assets/hand-right.png",
+    "sliderIcon": "assets/baby-marker.png",
+    "appIcon": "assets/cta-family.png",
+    "googlePlayBadge": "",
+    "appStoreBadge": "",
+    "leftArrow": "",
+    "rightArrow": "",
+    "audio": "assets/reference-audio.wav"
+  },
+  "copy": {
+    "similarityLabel": "Parents&Baby Similarity",
+    "ctaTitle": "AI BABY GENERATOR",
+    "ctaButton": "Download Now!"
+  },
+  "colors": {
+    "background": "#000000",
+    "ctaTop": "#3155f7",
+    "ctaMiddle": "#b739de",
+    "ctaBottom": "#f31479",
+    "ctaButtonTop": "#3159ff",
+    "ctaButtonBottom": "#2036c9"
+  },
+  "timing": {
+    "sliderStartSeconds": 2.033,
+    "sliderMoveSeconds": 0.45,
+    "resultHoldSeconds": 1.05,
+    "ctaStartSeconds": 10.833
+  },
+  "babyCropY": {
+    "neutral": 9,
+    "mom": 8,
+    "dad": 5
+  }
+}
